@@ -1,0 +1,2 @@
+# 6d4640361b193fa5-construction-email-marketing-a
+The fastest way to add powerful functionality to WordPress without writing code. No setup fees. No learning curve.  Compatible with all major WordPress themes and page builders. Regular security updates. Works with WordPress multisite.  ## What's Included  - Construction Email Marketing Automation — fully configured and ready to use - Clean admin s
